@@ -5,8 +5,11 @@ class Solution:
             mini = nums[i]
             maxi = nums[i]
             for j in range(i+1,len(nums)) :
-                mini = min(mini, nums[j])
-                maxi = max(maxi, nums[j])
+                if mini > nums[j] :
+                    mini = nums[j]
+                if maxi < nums[j] :
+                    maxi = nums[j]
+                
                 Sum += maxi - mini
             
         return Sum
